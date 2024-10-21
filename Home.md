@@ -1,6 +1,6 @@
 Youtube Channel: https://www.youtube.com/@xdskillup-i6c
 
-- [XSU0001 Installing Ubuntu 20.04 in VirtualBox](XSU001)
+- [XSU0001 Installing Ubuntu 20.04 in VirtualBox](XSU0001)
 - [XSU0002 Installing kubernetes (kubeadm, docker) on Ubuntu 20.04](XSU0002)
 - [XSU0003 Installing kubernetes (kubeadm, containerd) on Ubuntu 20.04](XSU0003)
 - [XSU0004 Installing kubernetes (kubeadm, CRI-O) on Ubuntu 20.04](XSU0004)
