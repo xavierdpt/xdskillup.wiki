@@ -2,11 +2,11 @@ Youtube Channel: https://www.youtube.com/@xdskillup-i6c
 
 Compact videos:
 
-## Installing Ubuntu 20.04 in VirtualBox
+## XSU0001 Installing Ubuntu 20.04 in VirtualBox
 
 Coming soon
 
-## Installing kubernetes (kubeadm, docker) on Ubuntu 20.04
+## C0001 Installing kubernetes (kubeadm, docker) on Ubuntu 20.04
 
 Coming soon
 
