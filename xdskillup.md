@@ -1,7 +1,5 @@
 Youtube Channel: https://www.youtube.com/@xdskillup-i6c
 
-Compact videos:
-
 ## XSU0001 Installing Ubuntu 20.04 in VirtualBox
 
 Coming soon
