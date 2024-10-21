@@ -13,5 +13,5 @@ Compact videos:
 - Installing flannel on Kubernetes
 - Installing calico on Kubernetes
 - Installing cilium on Kubernetes
-
+- Querying cluster information with an XML database
 
